@@ -1,5 +1,16 @@
 const galleryData = [
     {
+        "id": "water-damages-ceiling",
+        "title": "Water-Damages-Ceiling",
+        "afterImages": [
+            "images/projects/water-damages-ceiling/after/284.jpg"
+        ],
+        "beforeImages": [
+            "images/projects/water-damages-ceiling/before/283.jpg"
+        ],
+        "hasBefore": true
+    },
+    {
         "id": "general_work",
         "title": "General Work",
         "afterImages": [
